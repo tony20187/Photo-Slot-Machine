@@ -22,18 +22,21 @@
     ],
     "win": {
       "target": "nsis",
-      "icon": "icon.ico",
+      "icon": "icon.ico",  
       "artifactName": "${productName}-Setup-${version}.exe"
     },
     "nsis": {
-      "oneClick": false,                         
+      "oneClick": false,
       "allowElevation": true,
       "allowToChangeInstallationDirectory": true,
       "perMachine": false,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "華谷三格照片自選拉霸機",
-      "runAfterFinish": true
+      "runAfterFinish": true,
+      "installerIcon": "icon.ico",       
+      "uninstallerIcon": "icon.ico",      
+      "installerHeaderIcon": "icon.ico"   
     }
   },
   "devDependencies": {
