@@ -9,7 +9,7 @@
   },
   "build": {
     "appId": "com.huagu.slot.v3",
-    "productName": "華谷照片拉霸機",
+    "productName": "華谷三格照片自選拉霸機",
     "directories": { "output": "release" },
     "files": [
       "index.html",
@@ -32,7 +32,7 @@
       "perMachine": false,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "華谷照片拉霸機",
+      "shortcutName": "華谷三格照片自選拉霸機",
       "runAfterFinish": true
     }
   },
